@@ -1,0 +1,1 @@
+Art Definition setup
