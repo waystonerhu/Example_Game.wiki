@@ -9,25 +9,25 @@ Character Moodboards
 
 # Style Definition #
 Style Definition page
-##Linework##
+## Linework ##
 Linework standards
-##Colour##
+## Colour ##
 Colour Palette
-##Shading##
+## Shading ##
 Shading Standards and Tutorial
 
 # Concept Art #
 Concept Hub
-##Character##
+## Character ##
 Character Concept Art
-##Environment##
+## Environment ##
 Environment Concept Art
-##Props## 
+## Props ## 
 Prop Concept Art
 
 # 3D Standards #
 Standard Definition for 3D Assets
-##Polycount##
+## Polycount ##
 Polycount Page
-##Texture Setup##
+## Texture Setup ##
 Texture standards, tutorials etc.
